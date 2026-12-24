@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello world, I'm TealTurbine16
 
-<!--
-**TealTurbine16/TealTurbine16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First, solve the problem. Then write the code. ML engineer.
 
-Here are some ideas to get you started:
+**What are you interested in?**
+Mostly automation and side projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Python, C, TypeScript & Node.js, Python & PyTorch, Python & Django, Python & FastAPI.
+
+**What do you do outside of code?**
+Enjoys calligraphy and self-hosting. Happiest with a coffee and a blank page.
+
+**What do you do?**
+I'm a ML engineer. Enjoy the process. Based in Las Vegas, US.
+
+_That's all for now — have a great day._
